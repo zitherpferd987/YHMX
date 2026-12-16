@@ -1,4 +1,4 @@
-<a href="https://yhmx6.github.io/YHMX/">
+<a href="https://zitherpferd987.github.io/YHMX/">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="docs/images/cover.webp">
     <img width="100%" alt="YHMX 个人终端。列车沿海岸环线、赤沙阵列和雪线观测站行驶，点击进入网站。" src="docs/images/route.webp">
@@ -7,7 +7,7 @@
 
 # YHMX · 个人终端
 
-**[打开在线作品集](https://yhmx6.github.io/YHMX/)**　·　[截图与海报](docs/gallery.md)　·　[下载离线版](https://github.com/Yhmx6/YHMX/releases/latest/download/YHMX-public.html)　·　[换成自己的内容](docs/customize.md)　·　[English](README.en.md)
+**[打开在线作品集](https://zitherpferd987.github.io/YHMX/)**　·　[截图与海报](docs/gallery.md)　·　[下载离线版](https://github.com/Yhmx6/YHMX/releases/latest/download/YHMX-public.html)　·　[换成自己的内容](docs/customize.md)　·　[English](README.en.md)
 
 一条铁路线串起三处虚构地景。选中海岸环线，再打开影像记录，就能看到白模里的高架桥出现在海湾上空。转动一台机械地月仪，旁边的月相海报也会换成对应的相位。
 
@@ -26,14 +26,14 @@
 <a href="https://yhmx6.github.io/YHMX/#home/map"><img width="49%" src="docs/images/map.webp" alt="全线地形，俯瞰轨道穿过三处地貌"></a>
 <a href="https://yhmx6.github.io/YHMX/#projects/rover"><img width="49%" src="docs/images/parts.webp" alt="月面巡视车，拆开前轮、桅杆与太阳翼"></a>
 
-**[全线地形](https://yhmx6.github.io/YHMX/#home/map)**　点一处站名，进入它的白模。按 `C` 拉开地层，按 `G` 回到全线。<br>
-**[项目档案](https://yhmx6.github.io/YHMX/#projects/rover)**　转动巡视车，拆下前轮，试着调整转角。五件展品共十五组可拆部件。
+**[全线地形](https://zitherpferd987.github.io/YHMX/#home/map)**　点一处站名，进入它的白模。按 `C` 拉开地层，按 `G` 回到全线。<br>
+**[项目档案](https://zitherpferd987.github.io/YHMX/#projects/rover)**　转动巡视车，拆下前轮，试着调整转角。五件展品共十五组可拆部件。
 
-<a href="https://yhmx6.github.io/YHMX/#ideas/ridge"><img width="49%" src="docs/images/ridge.webp" alt="山脊剖面，橙红色等高线印在黑色纸面上"></a>
-<a href="https://yhmx6.github.io/YHMX/#gallery/coast"><img width="49%" src="docs/images/plate.webp" alt="海岸环线，黄白列车穿过海面上的高架桥"></a>
+<a href="https://zitherpferd987.github.io/YHMX/#ideas/ridge"><img width="49%" src="docs/images/ridge.webp" alt="山脊剖面，橙红色等高线印在黑色纸面上"></a>
+<a href="https://zitherpferd987.github.io/YHMX/#gallery/coast"><img width="49%" src="docs/images/plate.webp" alt="海岸环线，黄白列车穿过海面上的高架桥"></a>
 
-**[灵感手记](https://yhmx6.github.io/YHMX/#ideas/ridge)**　切换八张动态海报，打开印刷工具，分开查看各色印版，再导出 PNG。<br>
-**[影像记录](https://yhmx6.github.io/YHMX/#gallery/coast)**　把海岸画面拆成四层，切换原画与摄影风格图，重新取景并保存相纸。
+**[灵感手记](https://zitherpferd987.github.io/YHMX/#ideas/ridge)**　切换八张动态海报，打开印刷工具，分开查看各色印版，再导出 PNG。<br>
+**[影像记录](https://zitherpferd987.github.io/YHMX/#gallery/coast)**　把海岸画面拆成四层，切换原画与摄影风格图，重新取景并保存相纸。
 
 <a href="docs/images/stills/cutaway.webp"><img width="49%" src="docs/images/stills/cutaway.webp" alt="剖面制图，立体地形下的黄色切面与高差曲线"></a> <a href="docs/images/stills/plates.webp"><img width="49%" src="docs/images/stills/plates.webp" alt="四层空间底片展开，远景和前景分离"></a>
 
@@ -43,7 +43,7 @@
 
 <a href="docs/images/stills/snow-badge.webp"><img width="32%" src="docs/images/stills/snow-badge.webp" alt="向右拉起雪线观测站的黄色证件"></a> <a href="docs/images/stills/coast-badge.webp"><img width="32%" src="docs/images/stills/coast-badge.webp" alt="海岸环线的蓝色证件与背后的透视字标"></a> <a href="docs/images/stills/array-badge.webp"><img width="32%" src="docs/images/stills/array-badge.webp" alt="赤沙阵列证件与橙红色字标"></a>
 
-按 `T` 打开[转盘](https://yhmx6.github.io/YHMX/#home/dial)，切换明暗，进入「个人档案」。拖一下证件再放手，或点击翻面。滚轮在四个公开栏目之间循环，方向键切换当前作品。手机上可以横滑、双指取景。更多按键与触控操作见站内「设置 → 操作指南」。
+按 `T` 打开[转盘](https://zitherpferd987.github.io/YHMX/#home/dial)，切换明暗，进入「个人档案」。拖一下证件再放手，或点击翻面。滚轮在四个公开栏目之间循环，方向键切换当前作品。手机上可以横滑、双指取景。更多按键与触控操作见站内「设置 → 操作指南」。
 
 ## 八张动态海报
 
